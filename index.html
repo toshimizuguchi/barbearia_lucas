@@ -1,0 +1,472 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Barbearia Lucas — Precisão, Estilo e Tradição</title>
+  <meta name="description" content="Barbearia Lucas: cortes degradê, tesoura, freestyle e barba desenhada com acabamento impecável em um ambiente moderno e confortável." />
+  <link rel="icon" type="image/png" href="assets/logo.png" />
+
+  <!-- Google Fonts: Cormorant Garamond (editorial luxury) + Plus Jakarta Sans (clean minimal UI) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Subtle ambient glow -->
+  <div class="ambient-glow" aria-hidden="true"></div>
+
+  <!-- Navigation -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#inicio" class="brand" aria-label="Barbearia Lucas - Início">
+        <img src="assets/logo.png" alt="Logo Barbearia Lucas" class="brand-logo" />
+        <span class="brand-text">
+          <span class="brand-sub">BARBEARIA</span>
+          <span class="brand-name">Lucas</span>
+        </span>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Navegação principal">
+        <a href="#servicos">Serviços</a>
+        <a href="#galeria">Trabalhos</a>
+        <a href="#espaco">O Espaço</a>
+        <a href="#contato">Contato</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button type="button" class="btn btn-gold btn-sm" data-open-booking>
+          Agendar
+        </button>
+        <button type="button" class="menu-toggle" id="menuToggle" aria-label="Abrir menu" aria-expanded="false">
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero" id="inicio">
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <div class="eyebrow">
+            <span class="eyebrow-line"></span>
+            <span>PRECISÃO &bull; ESTILO &bull; TRADIÇÃO</span>
+          </div>
+
+          <h1 class="hero-title">
+            O corte que impõe <em>presença.</em>
+          </h1>
+
+          <p class="hero-subtitle">
+            Degradê navalhado, barba esculpida e acabamento impecável.
+            Um espaço pensado para quem valoriza o detalhe do começo ao fim.
+          </p>
+
+          <div class="hero-cta">
+            <button type="button" class="btn btn-gold btn-lg" data-open-booking>
+              <span>Agendar Horário</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </button>
+            <a href="#servicos" class="btn btn-ghost btn-lg">Ver Serviços</a>
+          </div>
+
+          <div class="hero-meta">
+            <div class="meta-item">
+              <span class="meta-label">Terça a Sábado</span>
+              <span class="meta-value">09h às 20h</span>
+            </div>
+            <div class="meta-divider"></div>
+            <div class="meta-item">
+              <span class="meta-label">Especialidade</span>
+              <span class="meta-value">Fade, Barba &amp; Freestyle</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal delay-1">
+          <div class="visual-stage">
+            <div class="visual-frame main-frame">
+              <img src="assets/barbeiro-tesoura.png" alt="Barbeiro realizando corte de precisão na tesoura na Barbearia Lucas" />
+              <div class="frame-caption">Precisão na Tesoura</div>
+            </div>
+
+            <div class="visual-frame accent-frame">
+              <img src="assets/corte-degrade.png" alt="Corte degradê com acabamento marcado" />
+            </div>
+
+            <div class="emblem-badge" title="Barbearia Lucas">
+              <img src="assets/logo.png" alt="Emblema Barbearia Lucas" />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Minimalist Ticker Strip -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <span>DEGRADÊ NAVALHADO</span>
+        <span class="dot">&diams;</span>
+        <span>BARBA DESENHADA</span>
+        <span class="dot">&diams;</span>
+        <span>CORTE NA TESOURA</span>
+        <span class="dot">&diams;</span>
+        <span>FREESTYLE &amp; RISCOS</span>
+        <span class="dot">&diams;</span>
+        <span>ACABAMENTO IMPECÁVEL</span>
+        <span class="dot">&diams;</span>
+        <span>DEGRADÊ NAVALHADO</span>
+        <span class="dot">&diams;</span>
+        <span>BARBA DESENHADA</span>
+        <span class="dot">&diams;</span>
+        <span>CORTE NA TESOURA</span>
+        <span class="dot">&diams;</span>
+        <span>FREESTYLE &amp; RISCOS</span>
+        <span class="dot">&diams;</span>
+        <span>ACABAMENTO IMPECÁVEL</span>
+        <span class="dot">&diams;</span>
+      </div>
+    </div>
+
+    <!-- Services Section -->
+    <section class="section" id="servicos">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">01 / SERVIÇOS</span>
+          <h2 class="section-title">Menu de <em>Cortes &amp; Barba</em></h2>
+          <p class="section-desc">
+            Cada atendimento é feito sem pressa, com técnica apurada e atenção total ao seu estilo.
+          </p>
+        </div>
+
+        <div class="services-list">
+          <article class="service-row reveal" data-service="Corte Degradê / Fade">
+            <div class="service-info">
+              <div class="service-top">
+                <h3>Corte Degradê / Fade</h3>
+                <span class="service-time">40 min</span>
+              </div>
+              <p>Disfarce limpo na zero ou navalhado, com pezinho e contornos milimétricos.</p>
+            </div>
+            <div class="service-right">
+              <span class="service-price">R$ 40</span>
+              <button type="button" class="service-book" data-open-booking data-service-name="Corte Degradê / Fade">Agendar &rarr;</button>
+            </div>
+          </article>
+
+          <article class="service-row reveal" data-service="Corte na Tesoura">
+            <div class="service-info">
+              <div class="service-top">
+                <h3>Corte na Tesoura</h3>
+                <span class="service-time">45 min</span>
+              </div>
+              <p>Texturização, caimento natural e finalização sob medida para o formato do seu rosto.</p>
+            </div>
+            <div class="service-right">
+              <span class="service-price">R$ 45</span>
+              <button type="button" class="service-book" data-open-booking data-service-name="Corte na Tesoura">Agendar &rarr;</button>
+            </div>
+          </article>
+
+          <article class="service-row reveal" data-service="Corte + Freestyle / Risco">
+            <div class="service-info">
+              <div class="service-top">
+                <h3>Corte + Freestyle / Risco</h3>
+                <span class="service-time">50 min</span>
+              </div>
+              <p>Corte completo com risco lateral ou desenho artístico exclusivo feito na navalha.</p>
+            </div>
+            <div class="service-right">
+              <span class="service-price">R$ 50</span>
+              <button type="button" class="service-book" data-open-booking data-service-name="Corte + Freestyle / Risco">Agendar &rarr;</button>
+            </div>
+          </article>
+
+          <article class="service-row reveal" data-service="Barba Desenhada">
+            <div class="service-info">
+              <div class="service-top">
+                <h3>Barba Desenhada</h3>
+                <span class="service-time">30 min</span>
+              </div>
+              <p>Alinhamento geométrico, degradê na lateral e acabamento suave no pescoço e bochechas.</p>
+            </div>
+            <div class="service-right">
+              <span class="service-price">R$ 35</span>
+              <button type="button" class="service-book" data-open-booking data-service-name="Barba Desenhada">Agendar &rarr;</button>
+            </div>
+          </article>
+
+          <article class="service-row featured reveal" data-service="Combo Lucas (Corte + Barba)">
+            <div class="service-info">
+              <div class="service-top">
+                <h3>Combo Lucas <span class="badge-gold">Mais Pedido</span></h3>
+                <span class="service-time">70 min</span>
+              </div>
+              <p>A experiência completa: corte (degradê ou tesoura) + barba desenhada + finalização.</p>
+            </div>
+            <div class="service-right">
+              <span class="service-price">R$ 70</span>
+              <button type="button" class="service-book" data-open-booking data-service-name="Combo Lucas (Corte + Barba)">Agendar &rarr;</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="section section-alt" id="galeria">
+      <div class="container">
+        <div class="section-header-row reveal">
+          <div>
+            <span class="section-tag">02 / PORTFÓLIO</span>
+            <h2 class="section-title">Trabalhos <em>Reais</em></h2>
+          </div>
+
+          <div class="filter-tabs" role="tablist" aria-label="Filtrar galeria">
+            <button type="button" class="filter-btn active" data-filter="all" role="tab" aria-selected="true">Todos</button>
+            <button type="button" class="filter-btn" data-filter="cortes" role="tab" aria-selected="false">Cortes</button>
+            <button type="button" class="filter-btn" data-filter="barba" role="tab" aria-selected="false">Barba</button>
+            <button type="button" class="filter-btn" data-filter="espaco" role="tab" aria-selected="false">O Espaço</button>
+          </div>
+        </div>
+
+        <div class="gallery-grid" id="galleryGrid">
+          <figure class="gallery-card reveal" data-category="cortes" data-caption="Degradê limpo com perfil marcado">
+            <img src="assets/corte-degrade.png" alt="Corte degradê com acabamento marcado" loading="lazy" />
+            <figcaption>
+              <span class="cap-cat">Corte</span>
+              <span class="cap-title">Degradê &amp; Perfil</span>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-card reveal" data-category="cortes" data-caption="Corte social moderno com risco na navalha">
+            <img src="assets/corte-risco.png" alt="Corte com risco lateral marcado na navalha" loading="lazy" />
+            <figcaption>
+              <span class="cap-cat">Corte</span>
+              <span class="cap-title">Risco na Navalha</span>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-card reveal" data-category="cortes" data-caption="Freestyle artístico exclusivo feito à mão livre">
+            <img src="assets/corte-freestyle.png" alt="Corte com desenho freestyle lateral" loading="lazy" />
+            <figcaption>
+              <span class="cap-cat">Freestyle</span>
+              <span class="cap-title">Desenho Exclusivo</span>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-card reveal" data-category="barba" data-caption="Barba desenhada com linhas precisas e degradê">
+            <img src="assets/barba-desenhada.png" alt="Barba desenhada com contorno impecável" loading="lazy" />
+            <figcaption>
+              <span class="cap-cat">Barba</span>
+              <span class="cap-title">Barba Esculpida</span>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-card reveal" data-category="cortes" data-caption="Corte na tesoura com caimento e textura">
+            <img src="assets/barbeiro-tesoura.png" alt="Barbeiro cortando cabelo com tesoura" loading="lazy" />
+            <figcaption>
+              <span class="cap-cat">Técnica</span>
+              <span class="cap-title">Precisão na Tesoura</span>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-card reveal" data-category="barba" data-caption="Acabamento detalhado na barba e pescoço">
+            <img src="assets/barba-acabamento.png" alt="Acabamento na barba com máquina e escova" loading="lazy" />
+            <figcaption>
+              <span class="cap-cat">Barba</span>
+              <span class="cap-title">Acabamento Fino</span>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-card reveal" data-category="espaco" data-caption="Estrutura ampla, climatizada e equipada">
+            <img src="assets/espaco-cadeiras.png" alt="Interior da Barbearia Lucas com cadeiras de barbeiro" loading="lazy" />
+            <figcaption>
+              <span class="cap-cat">Ambiente</span>
+              <span class="cap-title">Nossa Estrutura</span>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-card reveal" data-category="espaco" data-caption="Equipe pronta para atender com qualidade">
+            <img src="assets/espaco-movimento.png" alt="Barbeiros atendendo clientes na Barbearia Lucas" loading="lazy" />
+            <figcaption>
+              <span class="cap-cat">Equipe</span>
+              <span class="cap-title">Dia a Dia</span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- About / The Space Section -->
+    <section class="section" id="espaco">
+      <div class="container space-grid">
+        <div class="space-images reveal">
+          <div class="space-img-primary">
+            <img src="assets/espaco-cadeiras.png" alt="Ambiente interno da Barbearia Lucas" loading="lazy" />
+          </div>
+          <div class="space-img-secondary">
+            <img src="assets/espaco-movimento.png" alt="Atendimento na Barbearia Lucas" loading="lazy" />
+          </div>
+        </div>
+
+        <div class="space-content reveal delay-1">
+          <span class="section-tag">03 / O ESPAÇO</span>
+          <h2 class="section-title">Conforto, resenha e <em>alto padrão.</em></h2>
+          <p class="space-text">
+            A Barbearia Lucas nasceu com uma proposta direta: unir técnica de barbearia clássica e tendências atuais em um ambiente climatizado, organizado e acolhedor.
+          </p>
+
+          <div class="pillars">
+            <div class="pillar">
+              <span class="pillar-num">01</span>
+              <div>
+                <h4>Detalhe Milimétrico</h4>
+                <p>Do degradê mais limpo ao contorno da barba, cada linha é revisada antes de você sair da cadeira.</p>
+              </div>
+            </div>
+
+            <div class="pillar">
+              <span class="pillar-num">02</span>
+              <div>
+                <h4>Ambiente Climatizado</h4>
+                <p>Cadeiras profissionais, bancadas equipadas e espaço confortável para você relaxar.</p>
+              </div>
+            </div>
+
+            <div class="pillar">
+              <span class="pillar-num">03</span>
+              <div>
+                <h4>Atendimento Ágil</h4>
+                <p>Equipe preparada para garantir qualidade consistente e respeito ao seu tempo.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bold Minimalist CTA Banner -->
+    <section class="cta-section" id="contato">
+      <div class="container">
+        <div class="cta-box reveal">
+          <img src="assets/logo.png" alt="Logo Barbearia Lucas" class="cta-logo" />
+          <span class="section-tag">GARANTA SEU HORÁRIO</span>
+          <h2>Pronto para renovar o visual?</h2>
+          <p>Escolha seu serviço e confirme seu horário em segundos direto pelo WhatsApp.</p>
+          <div class="cta-actions">
+            <button type="button" class="btn btn-gold btn-lg" data-open-booking>
+              Agendar Agora
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Minimalist Footer -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img src="assets/logo.png" alt="Barbearia Lucas" />
+        <div>
+          <strong>Barbearia Lucas</strong>
+          <p>Estilo, precisão e tradição.</p>
+        </div>
+      </div>
+
+      <div class="footer-info">
+        <div>
+          <span class="footer-label">Horário</span>
+          <p>Terça a Sábado &bull; 09h às 20h</p>
+        </div>
+        <div>
+          <span class="footer-label">Atendimento</span>
+          <p>Agendamento &amp; Ordem de Chegada</p>
+        </div>
+      </div>
+
+      <div class="footer-copy">
+        &copy; <span id="year"></span> Barbearia Lucas. Todos os direitos reservados.
+      </div>
+    </div>
+  </footer>
+
+  <!-- Lightbox Modal -->
+  <div class="modal-backdrop" id="lightboxModal" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Visualizar imagem">
+    <button type="button" class="modal-close" id="lightboxClose" aria-label="Fechar imagem">&times;</button>
+    <div class="lightbox-content">
+      <img src="" alt="" id="lightboxImg" />
+      <p id="lightboxCaption"></p>
+    </div>
+  </div>
+
+  <!-- Booking Modal -->
+  <div class="modal-backdrop" id="bookingModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="bookingTitle">
+    <div class="booking-card">
+      <button type="button" class="modal-close" id="bookingClose" aria-label="Fechar agendamento">&times;</button>
+      <div class="booking-header">
+        <span class="section-tag">AGENDAMENTO RÁPIDO</span>
+        <h3 id="bookingTitle">Reserve seu horário</h3>
+      </div>
+
+      <form id="bookingForm" class="booking-form">
+        <div class="field">
+          <label for="clientName">Seu Nome</label>
+          <input type="text" id="clientName" name="clientName" placeholder="Ex: João Silva" required />
+        </div>
+
+        <div class="field">
+          <label for="serviceSelect">Serviço</label>
+          <select id="serviceSelect" name="serviceSelect" required>
+            <option value="Corte Degradê / Fade">Corte Degradê / Fade — R$ 40</option>
+            <option value="Corte na Tesoura">Corte na Tesoura — R$ 45</option>
+            <option value="Corte + Freestyle / Risco">Corte + Freestyle / Risco — R$ 50</option>
+            <option value="Barba Desenhada">Barba Desenhada — R$ 35</option>
+            <option value="Combo Lucas (Corte + Barba)">Combo Lucas (Corte + Barba) — R$ 70</option>
+          </select>
+        </div>
+
+        <div class="field-row">
+          <div class="field">
+            <label for="bookingDate">Dia</label>
+            <input type="date" id="bookingDate" name="bookingDate" required />
+          </div>
+          <div class="field">
+            <label for="bookingTime">Horário Preferido</label>
+            <select id="bookingTime" name="bookingTime" required>
+              <option value="09:00">09:00</option>
+              <option value="10:00">10:00</option>
+              <option value="11:00">11:00</option>
+              <option value="13:00">13:00</option>
+              <option value="14:00">14:00</option>
+              <option value="15:00">15:00</option>
+              <option value="16:00">16:00</option>
+              <option value="17:00">17:00</option>
+              <option value="18:00">18:00</option>
+              <option value="19:00">19:00</option>
+            </select>
+          </div>
+        </div>
+
+        <button type="submit" class="btn btn-gold btn-full">
+          Confirmar via WhatsApp
+        </button>
+        <p class="booking-note" id="bookingFeedback">
+          Você será redirecionado com a mensagem pronta para agilizar seu atendimento.
+        </p>
+      </form>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
